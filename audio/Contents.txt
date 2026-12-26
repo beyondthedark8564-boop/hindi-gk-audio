@@ -1,7 +1,7 @@
 Blind Tech Hub - General Knowledge Audio Library
 Language: Hindi. Voice: Microsoft Swara.
-Total topics: 70
-Total files: 71 (including the introduction)
+Total topics: 75
+Total files: 75 (including the introduction)
 
 INTRODUCTION
   00 - Introduction.mp3 - 2 min 24 s
@@ -77,5 +77,10 @@ TOPICS (A to Z)
 68. World Organisations.mp3 - 2 min 50 s
 69. World Records and Extremes.mp3 - 3 min 30 s
 70. World Religions and Holy Books.mp3 - 4 min 48 s
+71. Operating Systems - Introduction.mp3 - 4 min 57 s
+72. Windows - Every Version.mp3 - 4 min 56 s
+73. Linux - Every Distribution.mp3 - 4 min 31 s
+74. Solar System - Every Planet.mp3 - 5 min 2 s
 
-Total running time: 4 hours 24 minutes
+Total running time: 4 hours 43 minutes
+
